@@ -1,7 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.lyy9503/cognme-pet-ai-mcp",
-  "description": "Pet quality-of-life (HHHHHMM), 9-language pet loss sympathy messages & 20-language pet AI video prompts.",
+  "title": "Cognme Pet Care, Memorial & Pet AI Video MCP",
+  "description": "HHHHHMM 0-70 pet quality-of-life scale, 9-language pet loss sympathy & 20-language pet AI prompts.",
   "version": "1.0.0",
   "websiteUrl": "https://cognme.com/",
   "repository": {

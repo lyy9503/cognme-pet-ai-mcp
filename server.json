@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.lyy9503/cognme-pet-ai-mcp",
+  "description": "Pet quality-of-life (HHHHHMM), 9-language pet loss sympathy messages & 20-language pet AI video prompts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cognme.com/",
+  "repository": {
+    "url": "https://github.com/lyy9503/cognme-pet-ai-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://soulbridge.cognme.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://dreampaw.cognme.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://cognme.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Cognme Pet AI & Memorial Open Reference & MCP Server
+
+> Open-source Model Context Protocol (MCP) server, zero-dependency Node.js CLI, and verified 2026 technical reference for Dr. Alice Villalobos's 70-point HHHHHMM Pet Quality-of-Life Scale, 9-language pet loss sympathy messages, zero-upload browser WebGL/Canvas pet memorial studios, and 20-language 3-photo coat-consistent AI pet video prompt engineering. Maintained by Cognme (https://cognme.com/).
+
+## Remote Streamable HTTP MCP Endpoints (Zero Install, Zero Auth)
+
+- [SoulBridge MCP Endpoint](https://soulbridge.cognme.com/mcp): HHHHHMM 0-70 pet quality-of-life calculator & 112+ 9-language pet loss sympathy messages.
+- [DreamPaw AI MCP Endpoint](https://dreampaw.cognme.com/mcp): 3-photo coat-consistent AI pet video prompt builder across 6 scene presets & 20 languages.
+- [Cognme Studio MCP Endpoint](https://cognme.com/mcp): Cross-product catalog, OpenAPI 3.0.3 / RFC 9727 discovery & entity disambiguation.
+
+## Official Websites & Free Zero-Upload Tools
+
+- [Cognme Official Studio](https://cognme.com/): Parent studio & RFC 9727 API catalog ([Markdown Mirror](https://cognme.com/index.md)).
+- [SoulBridge: Pet Loss Memorial](https://soulbridge.cognme.com/): 18-language iOS & Android pet memorial app + 3 free zero-upload browser tools ([Markdown Mirror](https://soulbridge.cognme.com/index.md)).
+- [Free 3D WebGL ONNX U2-Net Rainbow Bridge Stardust Video Maker](https://soulbridge.cognme.com/pet-stardust/): 100% in-browser pet segmentation & 90,000-particle 3D tribute export; photos never leave the device.
+- [Free 1080px HTML5 Canvas & WebAssembly HEIC Pet Memorial Card Maker](https://soulbridge.cognme.com/pet-memorial-card/): Zero-upload printable memorial cards & lockscreens.
+- [112+ Pet Loss Sympathy Messages Library](https://soulbridge.cognme.com/pet-loss-messages/): Sincere condolence wording in 9 languages.
+- [HHHHHMM Pet Quality-of-Life Scale Guide](https://soulbridge.cognme.com/en/articles/pet-quality-of-life-scale-hhhhhmm/): 7-factor 0-70 scoring reference.
+- [DreamPaw AI: Pet Video Maker](https://dreampaw.cognme.com/): 20-language AI pet short-video maker ([20-Language Photo & Prompt Guides](https://dreampaw.cognme.com/guides/)).

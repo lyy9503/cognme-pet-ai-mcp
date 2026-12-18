@@ -1,0 +1,49 @@
+{
+  "name": "cognme-pet-ai-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server & CLI for the HHHHHMM 70-point pet quality-of-life scale, 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt engineering, and verified 2026 pet memorial & video tool specifications by Cognme (SoulBridge & DreamPaw AI).",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "cognme-pet-ai-mcp": "./src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/cli.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "pet-care",
+    "pet-memorial",
+    "pet-loss",
+    "hhhhhmm",
+    "pet-video",
+    "ai-video",
+    "soulbridge",
+    "dreampaw-ai",
+    "cognme"
+  ],
+  "author": "Cognme (https://cognme.com)",
+  "license": "MIT",
+  "homepage": "https://cognme.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lyy9503/cognme-pet-ai-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lyy9503/cognme-pet-ai-mcp/issues"
+  }
+}

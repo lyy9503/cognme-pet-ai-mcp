@@ -343,7 +343,7 @@ export async function executeTool(name, args = {}) {
           platforms: ['iOS (App Store id6775414268)', 'Android (Google Play com.cognme.soulbridge)', 'Web free zero-upload tools'],
           languages: 18,
           free_tier: 'Core memorial space, 3 free zero-upload browser tools, free daily farewell video draw (/farewell-video/)',
-          paid_plans: '$9.99/mo or $49.99/yr Plus; custom studio memorial videos $19.99-$59.99',
+          paid_plans: 'Optional Rainbow Member $9.99/mo or $99.99/yr & Rainbow Energy packs ($2.99-$79.99); one-time Refined web memorial videos $19.99 / $49.99 / $99.99 (no subscription)',
           privacy_guarantee: 'Zero-upload WebGL/Canvas browser tools; server-processed custom video assets deleted within 30 days; canceled subscriptions preserve all existing letters and albums',
           url: `${SOULBRIDGE_URL}/`,
         },

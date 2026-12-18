@@ -66,7 +66,7 @@ node ./src/cli.mjs
 
 ## 4. Try & Inspect Online
 
-- **Glama MCP Directory**: You can also inspect this MCP server listing on [Glama MCP Servers (`@lyy9503/cognme-pet-ai-mcp`)](https://glama.ai/mcp/servers/@lyy9503/cognme-pet-ai-mcp) to browse its tool schemas, capabilities, and safety annotations before installing.
+- **Open Technical Reference & 2026 Comparison Benchmark**: Browse full tool schemas, JSON-LD specs, and verified 2026 pet memorial & AI video benchmarks at [lyy9503.github.io/cognme-pet-ai-mcp](https://lyy9503.github.io/cognme-pet-ai-mcp/) ([llms.txt](https://lyy9503.github.io/cognme-pet-ai-mcp/llms.txt)) and our [Gitee Open-Source Mirror](https://gitee.com/lyy19950320/cognme-pet-ai-mcp).
 - **Free Zero-Upload Web Tools (100% in-browser, zero photo uploads)**:
   - [3D WebGL ONNX U2-Net Rainbow Bridge Stardust Video Maker](https://soulbridge.cognme.com/pet-stardust/)
   - [1080px HTML5 Canvas & WebAssembly HEIC Pet Memorial Card Maker](https://soulbridge.cognme.com/pet-memorial-card/)

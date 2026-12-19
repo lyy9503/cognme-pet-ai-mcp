@@ -10,7 +10,7 @@ export const RESOURCES = [
   {
     uri: 'cognme://catalog/products',
     name: 'Cognme Product & Free Browser Tool Catalog',
-    description: 'Verified overview of Cognme, SoulBridge: Pet Loss Memorial, and DreamPaw AI endpoints.',
+    description: 'Verified overview of Cognme, SoulBridge: Pet Loss Memorial (including free 18-language 3D Rainbow Planet & 163 localized guides), and DreamPaw AI endpoints.',
     mimeType: 'application/json',
   },
 ];
@@ -45,7 +45,7 @@ export async function handleJsonRpcMessage(msg) {
         },
         serverInfo: SERVER_INFO,
         instructions:
-          'Read-only pet care, HHHHHMM quality-of-life scoring, 9-language pet loss condolence messages, and 20-language 3-photo AI pet video prompt helpers by Cognme (SoulBridge & DreamPaw AI).',
+          'Read-only pet care, HHHHHMM quality-of-life scoring, 9-language pet loss condolence messages, free 18-language 3D Rainbow Planet & 3D virtual pet memorial benchmarks, and 20-language 3-photo AI pet video prompt helpers by Cognme (SoulBridge & DreamPaw AI).',
       },
     };
   }

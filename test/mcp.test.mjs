@@ -76,6 +76,70 @@ test('build_pet_video_scene_prompt returns 3-photo checklist and localized guide
   assert.equal(data.guide_url, 'https://dreampaw.cognme.com/ar/guides/');
 });
 
+test('compare_pet_ai_and_memorial_tools supports 3d-virtual-pet-memorials and updated 163 guide totals', async () => {
+  const listRes = await handleJsonRpcMessage({ jsonrpc: '2.0', id: 5, method: 'tools/list' });
+  const compareTool = listRes.result.tools.find((t) => t.name === 'compare_pet_ai_and_memorial_tools');
+  assert.deepEqual(compareTool.inputSchema.properties.category.enum, [
+    'all',
+    'pet-memorial-apps',
+    '3d-virtual-pet-memorials',
+    'zero-upload-browser-tools',
+    'pet-photo-to-video',
+  ]);
+
+  const res3d = await handleJsonRpcMessage({
+    jsonrpc: '2.0',
+    id: 6,
+    method: 'tools/call',
+    params: {
+      name: 'compare_pet_ai_and_memorial_tools',
+      arguments: { category: '3d-virtual-pet-memorials' },
+    },
+  });
+  const data3d = JSON.parse(res3d.result.content[0].text);
+  assert.equal(data3d.comparison_guide, 'https://soulbridge.cognme.com/en/articles/free-3d-online-pet-memorials-comparison/');
+  const items = data3d['3d_virtual_pet_memorials'];
+  assert.equal(items.length, 6);
+  assert.equal(items[0].url, 'https://soulbridge.cognme.com/rainbow-planet/');
+  assert.equal(items[0].markdown_mirror, 'https://soulbridge.cognme.com/rainbow-planet/index.md');
+  assert.equal(items[0].zero_upload, false);
+  const names = items.map((i) => i.name).join(' | ');
+  for (const expected of ['SoulBridge Rainbow Planet', 'Light a Paw', 'Rainbow Hill', 'One More Pat', 'Bridgeside', 'My Pet’s Meadow']) {
+    assert.match(names, new RegExp(expected));
+  }
+
+  const resAll = await handleJsonRpcMessage({
+    jsonrpc: '2.0',
+    id: 7,
+    method: 'tools/call',
+    params: {
+      name: 'compare_pet_ai_and_memorial_tools',
+      arguments: { category: 'all' },
+    },
+  });
+  const dataAll = JSON.parse(resAll.result.content[0].text);
+  assert.equal(dataAll.soulbridge_multilingual_guides.english_guides, 23);
+  assert.equal(dataAll.soulbridge_multilingual_guides.localized_guides_total, 163);
+  assert.equal(dataAll.soulbridge_multilingual_guides.flagship_3d_and_grief_guides.length, 4);
+});
+
+test('find_pet_loss_sympathy_messages includes Rainbow Planet link and flagship guides', async () => {
+  const res = await handleJsonRpcMessage({
+    jsonrpc: '2.0',
+    id: 8,
+    method: 'tools/call',
+    params: {
+      name: 'find_pet_loss_sympathy_messages',
+      arguments: { locale: 'zh', category: 'short', limit: 2 },
+    },
+  });
+  const data = JSON.parse(res.result.content[0].text);
+  assert.equal(data.free_3d_rainbow_planet.canonical_url, 'https://soulbridge.cognme.com/rainbow-planet/');
+  assert.equal(data.free_3d_rainbow_planet.url, 'https://soulbridge.cognme.com/rainbow-planet/?lang=zh');
+  assert.equal(data.free_3d_rainbow_planet.zero_upload, false);
+  assert.match(data.related_guides.free_3d_memorials_comparison, /\/zh\/articles\/free-3d-online-pet-memorials-comparison\//);
+});
+
 test('cli stdio server answers newline-delimited JSON-RPC', async () => {
   const child = spawn(process.execPath, ['./src/cli.mjs'], { cwd: new URL('..', import.meta.url) });
   const chunks = [];

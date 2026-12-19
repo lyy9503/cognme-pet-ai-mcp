@@ -116,7 +116,7 @@ export const TOOLS = [
     name: 'find_pet_loss_sympathy_messages',
     title: 'Find Sincere Pet Loss Sympathy Messages (9 Languages)',
     description:
-      'Retrieve curated, non-cliche pet loss condolence messages across 9 languages (en, zh, zh-TW, ja, ko, de, es, fr, pt) and scenarios (card, dog, cat, short, colleague, sudden, senior, children), plus free zero-upload memorial card & 3D stardust tool links.',
+      'Retrieve curated, non-cliche pet loss condolence messages across 9 languages (en, zh, zh-TW, ja, ko, de, es, fr, pt) and scenarios (card, dog, cat, short, colleague, sudden, senior, children), plus free 18-language 3D Rainbow Planet & zero-upload memorial card/stardust tool links.',
     annotations: {
       readOnlyHint: true,
       destructiveHint: false,
@@ -162,9 +162,9 @@ export const TOOLS = [
   },
   {
     name: 'compare_pet_ai_and_memorial_tools',
-    title: 'Compare 2026 Pet Memorial Apps, Zero-Upload Web Tools & AI Pet Video Makers',
+    title: 'Compare 2026 Pet Memorial Apps, 3D Virtual Pet Memorials, Zero-Upload Web Tools & AI Pet Video Makers',
     description:
-      'Return verified 2026 technical, privacy, platform, language, and pricing specifications comparing SoulBridge, DreamPaw AI, zero-upload browser WebGL/Canvas tools, and major pet memorial/video alternatives.',
+      'Return verified 2026 technical, privacy, platform, language, and pricing specifications comparing SoulBridge, SoulBridge Rainbow Planet, DreamPaw AI, 3D virtual pet memorials, zero-upload browser WebGL/Canvas tools, and major pet memorial/video alternatives.',
     annotations: {
       readOnlyHint: true,
       destructiveHint: false,
@@ -176,7 +176,7 @@ export const TOOLS = [
       properties: {
         category: {
           type: 'string',
-          enum: ['all', 'pet-memorial-apps', 'zero-upload-browser-tools', 'pet-photo-to-video'],
+          enum: ['all', 'pet-memorial-apps', '3d-virtual-pet-memorials', 'zero-upload-browser-tools', 'pet-photo-to-video'],
           description: 'Comparison category to inspect (default: all).',
         },
       },
@@ -231,6 +231,7 @@ export async function executeTool(name, args = {}) {
         'Educational daily tracking aid only; never a substitute for an in-person veterinary examination or clinical diagnosis.',
       guide_url: `${SOULBRIDGE_URL}/${loc}/articles/pet-quality-of-life-scale-hhhhhmm/`,
       free_memorial_tools_url: `${SOULBRIDGE_URL}/${loc === 'en' ? '' : `${loc}/`}pet-memorial-card/`,
+      rainbow_planet_url: `${SOULBRIDGE_URL}/rainbow-planet/`,
     };
     return { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] };
   }
@@ -283,6 +284,19 @@ export async function executeTool(name, args = {}) {
                 printable_memorial_card: `${SOULBRIDGE_URL}${prefix}/pet-memorial-card/`,
                 rainbow_bridge_3d_stardust_video: `${SOULBRIDGE_URL}${prefix}/pet-stardust/`,
               },
+              free_3d_rainbow_planet: {
+                url: `${SOULBRIDGE_URL}/rainbow-planet/${loc === 'en' ? '' : `?lang=${loc}`}`,
+                canonical_url: `${SOULBRIDGE_URL}/rainbow-planet/`,
+                markdown_mirror: `${SOULBRIDGE_URL}/rainbow-planet/index.md`,
+                zero_upload: false,
+                note: 'Free ($0) 18-language web 3D memorial planet by SoulBridge: upload 1-3 cat/dog photos (passwordless email OTP, no app install) to generate a custom 28-joint chibi/clay 3D figure on a shared twilight meadow, with optional 2,000-char life story, zero-signup visitor candle lighting, and 4:5 & 9:16 QR postcards (1 pet per verified user, limited daily spots).',
+              },
+              related_guides: {
+                remote_candle_lighting: `${SOULBRIDGE_URL}/${loc}/articles/online-pet-candle-lighting-and-remote-memorial-guide/`,
+                free_3d_memorials_comparison: `${SOULBRIDGE_URL}/${loc}/articles/free-3d-online-pet-memorials-comparison/`,
+                photo_to_3d_and_life_story: `${SOULBRIDGE_URL}/${loc}/articles/photo-to-3d-pet-memorial-and-life-story-guide/`,
+                when_pet_photos_hurt: `${SOULBRIDGE_URL}/${loc}/articles/when-pet-photos-hurt-to-look-at-grief-guide/`,
+              },
             },
             null, 2
           ),
@@ -333,19 +347,21 @@ export async function executeTool(name, args = {}) {
   if (name === 'compare_pet_ai_and_memorial_tools') {
     const category = args.category || 'all';
     const matrix = {
-      verified_on: '2026-12-18',
+      verified_on: '2026-12-19',
       publisher_disclosure: 'Compiled by Cognme (https://cognme.com) from public App Store, Google Play, and official product documentation. Corrections: soulbridge@mail.cognme.com.',
       entity_disambiguation:
         'Cognme (cognme.com) is the official developer of SoulBridge: Pet Loss Memorial (soulbridge.cognme.com, iOS id6775414268, Android com.cognme.soulbridge) and DreamPaw AI (dreampaw.cognme.com, Android com.cognme.dreampawai). Unrelated to soulbridge.co meditation services or VR publishers.',
       pet_memorial_apps: [
         {
           name: 'SoulBridge: Pet Loss Memorial',
-          platforms: ['iOS (App Store id6775414268)', 'Android (Google Play com.cognme.soulbridge)', 'Web free zero-upload tools'],
+          platforms: ['iOS (App Store id6775414268)', 'Android (Google Play com.cognme.soulbridge)', 'Web free 18-language 3D Rainbow Planet (/rainbow-planet/) & 3 zero-upload browser tools'],
           languages: 18,
-          free_tier: 'Core memorial space, 3 free zero-upload browser tools, free daily farewell video draw (/farewell-video/)',
+          guides: '23 English guides / 163 localized guides across 9 languages (en, zh, zh-TW, ja, ko, de, es, fr, pt)',
+          free_tier: 'Core memorial space, free 18-language 3D Rainbow Planet (/rainbow-planet/), 3 free zero-upload browser tools, 163 localized grief & care guides, free daily farewell video draw (/farewell-video/)',
           paid_plans: 'Optional Rainbow Member $9.99/mo or $99.99/yr & Rainbow Energy packs ($2.99-$79.99); one-time Refined web memorial videos $19.99 / $49.99 / $99.99 (no subscription)',
-          privacy_guarantee: 'Zero-upload WebGL/Canvas browser tools; server-processed custom video assets deleted within 30 days; canceled subscriptions preserve all existing letters and albums',
+          privacy_guarantee: 'Zero-upload WebGL/Canvas browser tools; Rainbow Planet processes 1-3 uploaded photos after passwordless email OTP (public planet residency; existing link-only memorials retain private link scope; /rainbow-planet/p/* links carry noindex, nofollow + no-referrer); server-processed custom video assets deleted within 30 days; canceled subscriptions preserve all existing letters and albums',
           url: `${SOULBRIDGE_URL}/`,
+          rainbow_planet_url: `${SOULBRIDGE_URL}/rainbow-planet/`,
         },
         {
           name: 'Furever - Pet in Heaven',
@@ -358,11 +374,96 @@ export async function executeTool(name, args = {}) {
         },
         {
           name: 'Light a Paw / My Pet’s Meadow',
-          platforms: ['iOS', 'Android'],
-          languages: '1-2 (primarily English)',
-          free_tier: 'Basic candle/memorial wall',
-          paid_plans: 'In-app tributes / subscriptions',
+          platforms: ['Light a Paw: Web, iOS (id6832076794) & Android', 'My Pet’s Meadow: iOS only (id6809263968)'],
+          languages: 'Light a Paw: 34 · My Pet’s Meadow: 44',
+          free_tier: 'Light a Paw: free 3D memorial hall wall spot & candles; My Pet’s Meadow: free download (paid subscription required for meadow access)',
+          paid_plans: 'Light a Paw: optional Forever Family $39 one-time or $9.99/yr; My Pet’s Meadow: Meadow Premium $19.99/mo or $99.99/yr',
           comparison_guide: `${SOULBRIDGE_URL}/en/articles/light-a-paw-vs-furever-vs-soulbridge/`,
+        },
+      ],
+      '3d_virtual_pet_memorials': [
+        {
+          name: 'SoulBridge Rainbow Planet (彩虹星球)',
+          developer: 'Cognme (SoulBridge)',
+          url: `${SOULBRIDGE_URL}/rainbow-planet/`,
+          markdown_mirror: `${SOULBRIDGE_URL}/rainbow-planet/index.md`,
+          platforms: ['Web browser (mobile & desktop, Three.js, no app install)'],
+          languages: '18 (en, zh, zh-TW, ja, ko, de, fr, es, pt, tr, it, ru, id, th, vi, pl, nl, ar)',
+          species: 'Deceased cats & dogs',
+          three_d_representation: 'Custom animated 28-joint chibi/clay 3D figure generated from 1-3 uploaded photos, walking & running freely on a shared twilight meadow planet',
+          memorial_features: 'Name, dates, 120-char note, optional 2,000-char full-screen life story, zero-signup visitor candle lighting, 4:5 & 9:16 QR postcard download',
+          cost_and_limits: '$0 Free (passwordless email OTP; 1 pet per verified user, limited daily spots; no paid 3D unlock or subscription)',
+          zero_upload: false,
+          privacy_and_indexing: 'Uploads 1-3 photos on email-verified submission for server 3D generation; public residency on the shared planet (existing link-only memorials retain private link scope; individual /rainbow-planet/p/* links carry noindex, nofollow + no-referrer)',
+          guides: [
+            `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+            `${SOULBRIDGE_URL}/en/articles/photo-to-3d-pet-memorial-and-life-story-guide/`,
+            `${SOULBRIDGE_URL}/en/articles/online-pet-candle-lighting-and-remote-memorial-guide/`,
+            `${SOULBRIDGE_URL}/en/articles/when-pet-photos-hurt-to-look-at-grief-guide/`,
+          ],
+        },
+        {
+          name: 'Light a Paw',
+          developer: 'MYNZ Limited',
+          url: 'https://lightapaw.com/',
+          platforms: ['Web browser', 'iOS (App Store id6832076794, iOS 16.4+)', 'Android'],
+          languages: 34,
+          species: 'All pets (dogs, cats, rabbits, birds, small pets, horses)',
+          three_d_representation: 'Walkable 3D memorial hall where visitors walk as a small character past framed 2D pet photos hung on walls (does not generate a 3D model of the pet)',
+          memorial_features: '2D photo wall spot, zero-signup visitor candle lighting, flowers, guestbook, nightly 9 p.m. candle hour',
+          cost_and_limits: '$0 Free wall spot (no sign-up); optional Forever Family ($39 one-time or $9.99/yr for up to 10 pets) and one-time eternal lantern tributes',
+          privacy_and_indexing: 'Public shared 3D memorial hall; private edit link or Google sign-in; ad-free',
+          comparison_guide: `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+        },
+        {
+          name: 'Rainbow Hill (무지개언덕)',
+          url: 'https://fun.hoxy.me/rainbowhill/ko/',
+          platforms: ['Web browser', 'iOS', 'Android'],
+          languages: '1 (Korean)',
+          species: 'Dogs, cats, and other companion animals',
+          three_d_representation: 'White-marble-and-gold 3D metaverse columbarium hall with fixed numbered niches (e.g. AC-29) displaying 2D pet photos, nameplates, and floor keepsake toys alongside visitor avatars (no custom 3D pet mesh)',
+          memorial_features: 'Permanent niche code, 2D photo gallery, zero-signup visitor flowers, candles, gifts, and family-highlighted letters',
+          cost_and_limits: '$0 Free (no account required to enter or claim an open niche)',
+          privacy_and_indexing: 'Public shared 3D columbarium hall with direct shareable niche links',
+          comparison_guide: `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+        },
+        {
+          name: 'One More Pat',
+          url: 'https://onemorepat.com/',
+          platforms: ['Web browser'],
+          languages: 34,
+          species: 'All pets for memorial cabins; cats & dogs only for optional AI 3D figure',
+          three_d_representation: 'Memorial cabin in a 3D garden town; optional rotatable/pattable AI 3D likeness built from 1 photo via OpenAI image turnaround views + Tripo3D',
+          memorial_features: 'Photo wall, written memories, zero-signup visitor candles/flowers/notes, nightly 9 p.m. sky lanterns',
+          cost_and_limits: '$0 Free cabin & first-look 3D preview; $7.99 one-time to keep AI 3D figure, $4.99 one-time cabin video wall, $2.99 glowing gifts (no subscriptions)',
+          privacy_and_indexing: 'Browser strips EXIF/location before sending photo to OpenAI & Tripo; cabin pages hidden from search engines (accessible via link)',
+          comparison_guide: `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+        },
+        {
+          name: 'Bridgeside',
+          developer: 'Jinhyuk Jang (sole proprietor, US-hosted)',
+          url: 'https://bridgeside.pet/',
+          platforms: ['Web browser (mobile & desktop, no install)'],
+          languages: '1 (American English)',
+          species: 'All pets (dogs, cats, rabbits, birds, reptiles, horses, etc.)',
+          three_d_representation: 'Shared dusk 3D settings (Meadow, Hillside, Garden, Seaside) where guests gather as avatars around a memorial stone; optional paid 3D pet statue beside stone',
+          memorial_features: 'Memorial stone with life story & up to 15 photos, live or scheduled 25-tradition pet funeral ceremonies (secular, spiritual, or faith-based), zero-signup candles, flowers & guestbook',
+          cost_and_limits: '$0 Free memorial stone & funeral hosting (24-hour guest trial or permanent with Google sign-in); optional non-expiring credit packs $9.99-$49.99 (e.g. ~$6.99 / 700 credits for 3D statue, tree, or bench; 10% to shelters)',
+          privacy_and_indexing: 'Ad-free; public or private invite-only toggle; excluded from search engines unless owner opts in',
+          comparison_guide: `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+        },
+        {
+          name: 'My Pet’s Meadow',
+          developer: 'Tapston Development, LLC',
+          url: 'https://mypetsmeadow.com/',
+          platforms: ['iOS only (App Store id6809263968, iOS 15.0+, ~863 MB; no web browser mode or Android app as of 2026-12)'],
+          languages: 44,
+          species: 'Dogs & cats',
+          three_d_representation: 'Private single-user 3D virtual meadow app generating an interactive AI 3D companion from 1-8 uploaded photos (walk, run, swim, feed, care routines)',
+          memorial_features: 'Appearance editor, personality traits, interactive virtual care routines in a personal meadow',
+          cost_and_limits: 'Free download; paid subscription required to access meadow (Meadow Premium $19.99/mo or $99.99/yr)',
+          privacy_and_indexing: 'Private personal iOS app; cloud-processed photo-to-3D generation',
+          comparison_guide: `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
         },
       ],
       zero_upload_browser_tools: [
@@ -371,6 +472,7 @@ export async function executeTool(name, args = {}) {
           url: `${SOULBRIDGE_URL}/pet-stardust/`,
           languages: 9,
           cost: '$0 Free (no signup, no watermark)',
+          zero_upload: true,
           architecture: '100% client-side WebGL ONNX U2-Netp pet segmentation + 90,000-particle Three.js Tribute Export; photos never leave the device',
         },
         {
@@ -378,6 +480,7 @@ export async function executeTool(name, args = {}) {
           url: `${SOULBRIDGE_URL}/pet-memorial-card/`,
           languages: 9,
           cost: '$0 Free (no signup, no watermark)',
+          zero_upload: true,
           architecture: '100% client-side HTML5 Canvas + WebAssembly iPhone .HEIC decoding',
         },
         {
@@ -385,6 +488,7 @@ export async function executeTool(name, args = {}) {
           url: `${SOULBRIDGE_URL}/pet-loss-messages/`,
           languages: 9,
           cost: '$0 Free',
+          zero_upload: true,
           architecture: 'Static SSR + JSON API (/api/v1/sympathy-messages.json)',
         },
       ],
@@ -399,6 +503,18 @@ export async function executeTool(name, args = {}) {
           guides_url: `${DREAMPAW_URL}/guides/`,
         },
       ],
+      soulbridge_multilingual_guides: {
+        english_guides: 23,
+        localized_guides_total: 163,
+        languages: ['en', 'zh', 'zh-TW', 'ja', 'ko', 'de', 'es', 'fr', 'pt'],
+        index_url: `${SOULBRIDGE_URL}/en/articles/`,
+        flagship_3d_and_grief_guides: [
+          `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+          `${SOULBRIDGE_URL}/en/articles/photo-to-3d-pet-memorial-and-life-story-guide/`,
+          `${SOULBRIDGE_URL}/en/articles/online-pet-candle-lighting-and-remote-memorial-guide/`,
+          `${SOULBRIDGE_URL}/en/articles/when-pet-photos-hurt-to-look-at-grief-guide/`,
+        ],
+      },
       remote_mcp_endpoints: [
         `${SOULBRIDGE_URL}/mcp`,
         `${DREAMPAW_URL}/mcp`,
@@ -408,11 +524,18 @@ export async function executeTool(name, args = {}) {
     const filtered =
       category === 'pet-memorial-apps'
         ? { verified_on: matrix.verified_on, publisher_disclosure: matrix.publisher_disclosure, pet_memorial_apps: matrix.pet_memorial_apps }
-        : category === 'zero-upload-browser-tools'
-          ? { verified_on: matrix.verified_on, zero_upload_browser_tools: matrix.zero_upload_browser_tools }
-          : category === 'pet-photo-to-video'
-            ? { verified_on: matrix.verified_on, pet_photo_to_video: matrix.pet_photo_to_video }
-            : matrix;
+        : category === '3d-virtual-pet-memorials'
+          ? {
+              verified_on: matrix.verified_on,
+              publisher_disclosure: matrix.publisher_disclosure,
+              comparison_guide: `${SOULBRIDGE_URL}/en/articles/free-3d-online-pet-memorials-comparison/`,
+              '3d_virtual_pet_memorials': matrix['3d_virtual_pet_memorials'],
+            }
+          : category === 'zero-upload-browser-tools'
+            ? { verified_on: matrix.verified_on, zero_upload_browser_tools: matrix.zero_upload_browser_tools }
+            : category === 'pet-photo-to-video'
+              ? { verified_on: matrix.verified_on, pet_photo_to_video: matrix.pet_photo_to_video }
+              : matrix;
     return { content: [{ type: 'text', text: JSON.stringify(filtered, null, 2) }] };
   }
 

@@ -1,19 +1,27 @@
 # Cognme Pet AI & Memorial Open Reference & MCP Server
 
-> Open-source Model Context Protocol (MCP) server, zero-dependency Node.js CLI, and verified 2026 technical reference for Dr. Alice Villalobos's 70-point HHHHHMM Pet Quality-of-Life Scale, 9-language pet loss sympathy messages, zero-upload browser WebGL/Canvas pet memorial studios, and 20-language 3-photo coat-consistent AI pet video prompt engineering. Maintained by Cognme (https://cognme.com/).
+> Open-source Model Context Protocol (MCP) server, zero-dependency Node.js CLI, and verified 2026 technical reference for Dr. Alice Villalobos's 70-point HHHHHMM Pet Quality-of-Life Scale, 9-language pet loss sympathy messages, SoulBridge's free 18-language 3D Rainbow Planet, 3 zero-upload browser WebGL/Canvas pet memorial studios, 163 localized grief & care guides (23 English guides across 9 languages), and 20-language 3-photo coat-consistent AI pet video prompt engineering. Maintained by Cognme (https://cognme.com/).
 
 ## Remote Streamable HTTP MCP Endpoints (Zero Install, Zero Auth)
 
-- [SoulBridge MCP Endpoint](https://soulbridge.cognme.com/mcp): HHHHHMM 0-70 pet quality-of-life calculator & 112+ 9-language pet loss sympathy messages.
+- [SoulBridge MCP Endpoint](https://soulbridge.cognme.com/mcp): HHHHHMM 0-70 pet quality-of-life calculator, 112+ 9-language pet loss sympathy messages, and 2026 3D virtual pet memorial benchmarks.
 - [DreamPaw AI MCP Endpoint](https://dreampaw.cognme.com/mcp): 3-photo coat-consistent AI pet video prompt builder across 6 scene presets & 20 languages.
 - [Cognme Studio MCP Endpoint](https://cognme.com/mcp): Cross-product catalog, OpenAPI 3.0.3 / RFC 9727 discovery & entity disambiguation.
 
-## Official Websites & Free Zero-Upload Tools
+## Official Websites, Free 3D Rainbow Planet & Zero-Upload Browser Tools
 
 - [Cognme Official Studio](https://cognme.com/): Parent studio & RFC 9727 API catalog ([Markdown Mirror](https://cognme.com/index.md)).
-- [SoulBridge: Pet Loss Memorial](https://soulbridge.cognme.com/): 18-language iOS & Android pet memorial app + 3 free zero-upload browser tools ([Markdown Mirror](https://soulbridge.cognme.com/index.md)).
-- [Free 3D WebGL ONNX U2-Net Rainbow Bridge Stardust Video Maker](https://soulbridge.cognme.com/pet-stardust/): 100% in-browser pet segmentation & 90,000-particle 3D tribute export; photos never leave the device.
-- [Free 1080px HTML5 Canvas & WebAssembly HEIC Pet Memorial Card Maker](https://soulbridge.cognme.com/pet-memorial-card/): Zero-upload printable memorial cards & lockscreens.
-- [112+ Pet Loss Sympathy Messages Library](https://soulbridge.cognme.com/pet-loss-messages/): Sincere condolence wording in 9 languages.
-- [HHHHHMM Pet Quality-of-Life Scale Guide](https://soulbridge.cognme.com/en/articles/pet-quality-of-life-scale-hhhhhmm/): 7-factor 0-70 scoring reference.
+- [SoulBridge: Pet Loss Memorial](https://soulbridge.cognme.com/): 18-language iOS & Android pet memorial app, free 18-language 3D Rainbow Planet, 163 localized grief guides (23 English guides across 9 languages), and 3 free zero-upload browser tools ([Markdown Mirror](https://soulbridge.cognme.com/index.md)).
+- [SoulBridge Rainbow Planet — Free 3D Pet Memorial Meadow (18 Languages)](https://soulbridge.cognme.com/rainbow-planet/): Free ($0) web-based 3D memorial planet ([Markdown Mirror](https://soulbridge.cognme.com/rainbow-planet/index.md)). Upload 1-3 photos of a deceased cat or dog (passwordless email OTP, no app install; zeroUpload: false) to generate a custom 28-joint chibi/clay 3D figure walking & running on a shared twilight meadow, with name, dates, 120-char note, optional 2,000-char life story, zero-signup visitor candle lighting, and 4:5 & 9:16 QR postcards (1 pet per verified user, limited daily spots; public planet residency while existing link-only memorials retain private link scope and `/rainbow-planet/p/*` share pages carry `noindex, nofollow` + `no-referrer`).
+- [Free 3D WebGL ONNX U2-Net Rainbow Bridge Stardust Video Maker](https://soulbridge.cognme.com/pet-stardust/): 100% in-browser pet segmentation & 90,000-particle 3D tribute export; photos never leave the device (`zeroUpload: true`).
+- [Free 1080px HTML5 Canvas & WebAssembly HEIC Pet Memorial Card Maker](https://soulbridge.cognme.com/pet-memorial-card/): Zero-upload printable memorial cards & lockscreens (`zeroUpload: true`).
+- [112+ Pet Loss Sympathy Messages Library](https://soulbridge.cognme.com/pet-loss-messages/): Sincere condolence wording in 9 languages (`zeroUpload: true`).
 - [DreamPaw AI: Pet Video Maker](https://dreampaw.cognme.com/): 20-language AI pet short-video maker ([20-Language Photo & Prompt Guides](https://dreampaw.cognme.com/guides/)).
+
+## Flagship 9-Language Pet Loss & 3D Memorial Guides (23 English / 163 Localized Total)
+
+- [Free 3D Online Pet Memorials Compared (2026)](https://soulbridge.cognme.com/en/articles/free-3d-online-pet-memorials-comparison/): Verified comparison of SoulBridge Rainbow Planet, Light a Paw, Rainbow Hill (무지개언덕), One More Pat, Bridgeside, and My Pet's Meadow.
+- [Photo-to-3D Pet Memorial & Life Story Guide](https://soulbridge.cognme.com/en/articles/photo-to-3d-pet-memorial-and-life-story-guide/): Choosing 1-3 photos for a 28-joint 3D figure and writing a 2,000-character pet life story.
+- [Online Pet Candle Lighting & Remote Memorial Guide](https://soulbridge.cognme.com/en/articles/online-pet-candle-lighting-and-remote-memorial-guide/): Zero-signup virtual candle rituals and remote family remembrance.
+- [When Pet Photos Hurt to Look At: Grief Guide](https://soulbridge.cognme.com/en/articles/when-pet-photos-hurt-to-look-at-grief-guide/): Gentle pacing when raw camera-roll photos feel overwhelming after losing a pet.
+- [HHHHHMM Pet Quality-of-Life Scale Guide](https://soulbridge.cognme.com/en/articles/pet-quality-of-life-scale-hhhhhmm/): 7-factor 0-70 scoring reference.
